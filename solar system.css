@@ -1,0 +1,490 @@
+*{
+
+margin: 0px;
+padding:0px;
+box-sizing: border-box;
+
+color: black;
+
+font-size: 20px;
+
+}
+
+.d1{
+height: 100vh;
+
+    background-color: black;
+
+position: relative;
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+}
+
+
+
+
+.box9{
+
+height: 200px;
+width: 200px;
+border-radius: 50%;
+box-shadow: 0px 0px 30px 20px orange;   
+background-color: yellow;
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+position:absolute;
+
+top: 50%;
+
+left: 50%;
+
+transform: translate(-50%     
+,-50%);
+
+}
+
+.box1{
+
+
+
+height: 50px;
+width: 50px;
+
+   border-radius: 50px;
+background-color: gray;
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+
+position:absolute;
+
+
+
+font-size: 15px;
+
+animation-name: moving;
+
+
+animation-duration: 3s;
+animation-timing-function:linear;
+animation-iteration-count: infinite;
+
+}
+@keyframes moving {
+
+from{
+
+transform: rotate(0deg) translateX(150px) ;
+    
+}
+
+to{
+
+
+transform: rotate(360deg) translateX(150px) ;
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+    
+
+
+
+}
+
+
+.box2{
+    
+    display: flex;
+    
+    justify-content: center;
+    
+    align-items: center;
+    
+    position: absolute;
+    border-radius: 50px;
+
+height: 80px;
+width: 80px;
+    background-color:orange ;
+
+
+    animation-name: move;
+animation-duration: 2s;
+
+animation-iteration-count: infinite;
+
+animation-timing-function:linear;
+
+
+
+}
+
+@keyframes move {
+
+
+    from{
+
+transform:rotate(0deg) translateX(230px) ;
+
+    }
+
+    
+
+    to{
+
+transform: rotate(360deg) translateX(230px) ;
+
+    }
+    
+}
+
+.box3{
+
+
+
+    
+display: flex;
+
+justify-content: center;
+
+
+
+align-items: center;
+
+position: absolute;
+    border-radius: 50px;
+
+height:70px;
+width: 70px;
+    background-color:green ;
+
+
+    
+    animation-name: run;
+animation-duration: 10s;
+
+animation-iteration-count: infinite;
+
+animation-timing-function:linear;
+
+
+
+}
+
+@keyframes run{
+
+
+    from{
+
+transform:rotate(0deg) translateX(310px) ;
+
+    }
+
+    
+
+    to{
+
+transform: rotate(360deg) translateX(310px) ;
+
+    }
+    
+}
+
+
+
+
+
+
+
+.box4{
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+    border-radius: 50px;
+position: absolute;
+height:60px;
+width: 60px;
+    background-color:red ;
+
+
+
+
+
+    
+    animation-name: round;
+animation-duration: 3s;
+
+animation-iteration-count: infinite;
+
+animation-timing-function:linear;
+
+
+
+}
+
+@keyframes round{
+
+
+    from{
+
+transform:rotate(0deg) translateX(380px) ;
+
+    }
+
+    
+
+    to{
+
+transform: rotate(360deg) translateX(380px) ;
+
+    }
+    
+}
+
+
+
+
+
+.box5{
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+    border-radius: 50px;
+
+position: absolute;
+
+
+height:80px;
+width: 80px;
+    background-color:rgb(205, 145, 33) ;
+
+
+
+
+    
+    animation-name: turn;
+animation-duration: 8s;
+
+animation-iteration-count: infinite;
+
+animation-timing-function:linear;
+
+
+
+}
+
+@keyframes turn{
+
+
+    from{
+
+transform:rotate(0deg) translateX(460px) ;
+
+    }
+
+    
+
+    to{
+
+transform: rotate(360deg) translateX(460px) ;
+
+    }
+    
+}
+
+
+
+
+
+.box6{
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+    border-radius: 50px;
+position: absolute;
+
+height:70px;
+width: 70px;
+    background-color:rgba(144, 57, 57, 0.74)
+     ;
+
+
+
+
+
+
+    
+    animation-name: fun;
+animation-duration: 6s;
+
+animation-iteration-count: infinite;
+
+animation-timing-function:linear;
+}
+
+
+
+
+@keyframes fun{
+
+
+    from{
+
+transform:rotate(0deg) translateX(540px) ;
+
+    }
+
+    
+
+    to{
+
+transform: rotate(360deg) translateX(540px) ;
+
+    }
+    
+}
+
+
+
+
+.box7{
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+    border-radius: 50px;
+position: absolute;
+
+height:50px;
+width: 50px;
+    background-color:skyblue ;
+
+
+
+font-size: 15px;
+
+
+
+    
+    animation-name: revolve;
+animation-duration: 5s;
+
+animation-iteration-count: infinite;
+
+animation-timing-function:linear;
+
+
+
+}
+
+@keyframes revolve{
+
+
+    from{
+
+transform:rotate(0deg) translateX(600px) ;
+
+    }
+
+    
+
+    to{
+
+transform: rotate(360deg) translateX(600px) ;
+
+    }
+    
+}
+
+
+
+
+.box8{
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+    border-radius: 50px;
+position: absolute;
+
+height:50px;
+width: 50px;
+    background-color:darkblue ;
+
+
+font-size: 15px;
+
+
+
+    
+    animation-name: revolves;
+animation-duration: 7s;
+
+animation-iteration-count: infinite;
+
+animation-timing-function:linear;
+
+
+
+}
+
+@keyframes revolves{
+
+
+    from{
+
+transform:rotate(0deg) translateX(650px) ;
+
+    }
+
+    
+
+    to{
+
+transform: rotate(360deg) translateX(650px) ;
+
+    }
+    
+}
